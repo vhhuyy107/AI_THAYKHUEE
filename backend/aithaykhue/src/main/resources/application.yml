@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: aithaykhue
+
+  datasource:
+    url: jdbc:mysql://localhost:3307/techstore
+    username: root
+    password: admin123
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: none
